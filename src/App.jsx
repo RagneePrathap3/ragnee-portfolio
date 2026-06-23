@@ -35,10 +35,12 @@ function App() {
         "MITRE ATT&CK based NLP platform that identifies cyber attack tactics and recommends mitigation strategies.",
     },
     {
-      title: "Business Analytics Dashboard",
-      description:
-        "Interactive analytics dashboards using SQL, Python and Tableau for actionable business insights.",
-    },
+  title: "Real-Time Content Propagation & Risk Analytics Dashboard",
+  github:
+    "https://github.com/RagneePrathap3/Real-Time-Content-Propagation-Risk-Analytics-Dashboard",
+  description:
+    "Power BI dashboard built on NewsAPI and PostgreSQL data to analyze topic distribution, content velocity, source influence and risk scoring in real time.",
+},
   ];
 
   return (
@@ -170,7 +172,7 @@ function App() {
 
           <p className="text-gray-300 text-lg leading-9">
 
-            Hey, I'm Ragnee — a full-stack developer with a
+            Hey, I'm Ragnee! A full-stack developer with a
             data science background based in Bengaluru.
 
             <br /><br />
@@ -182,10 +184,8 @@ function App() {
 
             <br /><br />
 
-            Outside of work I built IntelliDocs AI — a document
-            intelligence platform where users can upload business
-            documents and have conversations with them using RAG
-            and Gemini AI.
+            Outside of work, I build AI-driven applications and analytics platforms. Recent projects include IntelliDocs AI, a Cyber Threat Analysis System, and a Real-Time Content Propagation & Risk Analytics Dashboard leveraging Python, React, Flask, PostgreSQL, Power BI, and Generative AI.
+
 
             <br /><br />
 
@@ -369,13 +369,16 @@ function App() {
         <div className="grid md:grid-cols-3 gap-6">
 
           {projects.map((project) => (
-            <motion.div
-              key={project.title}
-              whileHover={{
-                y: -10,
-              }}
-              className="bg-zinc-900 rounded-3xl p-8 border border-zinc-800 hover:border-[#F5A623] transition"
-            >
+  <a
+    key={project.title}
+    href={project.github}
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    <motion.div
+      whileHover={{ y: -10 }}
+      className="bg-zinc-900 rounded-3xl p-8 border border-zinc-800 hover:border-[#F5A623] transition h-full"
+    >
 
               <h3 className="text-2xl font-bold mb-4">
                 {project.title}
@@ -385,7 +388,14 @@ function App() {
                 {project.description}
               </p>
 
+              {project.github && (
+  <div className="mt-6 text-[#F5A623] font-semibold">
+    View Project →
+  </div>
+)}
+
             </motion.div>
+            </a>
           ))}
 
         </div>
