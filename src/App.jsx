@@ -289,10 +289,6 @@ function App() {
 
       {/* Contact */}
       <section id="contact" className="max-w-6xl mx-auto px-6 py-32 text-center">
-        <GradientHeading>Get In Touch</GradientHeading>
-        <p className="text-gray-400 mb-10 text-lg">
-          Currently open to Software Engineering, Data Analytics and AI-focused opportunities.
-        </p>
         <div className="flex justify-center gap-8 text-4xl">
           <a href="https://github.com/RagneePrathap3" target="_blank" rel="noopener noreferrer" className="hover:text-[#F5A623] transition-transform hover:scale-110">
             <FaGithub />
